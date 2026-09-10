@@ -1,0 +1,13 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🔒 报告安全漏洞
+    url: https://github.com/holtwood/.github/blob/main/SECURITY.md
+    about: 请勿通过公开 Issue 报告安全问题，请使用私密报告渠道
+
+  - name: 📖 贡献指南
+    url: https://github.com/holtwood/.github/blob/main/CONTRIBUTING.md
+    about: 提交 Issue 或 PR 前，建议先阅读贡献指南
+
+  - name: 💬 提问与讨论
+    url: https://github.com/holtwood
+    about: 一般性提问请前往对应仓库的 Discussions（若该仓库已启用）
